@@ -23,10 +23,10 @@ A comprehensive task management system with both RESTful API and Command-Line In
 
 ## 🚀 Installation
 
-### 1. Clone or Download the Project
+### 1. Clone the Project
 
 ```bash
-cd /path/to/pyassesment
+github_link = https://github.com/harshbatham25/Task-Management-System-.git
 ```
 
 ### 2. Install Dependencies
