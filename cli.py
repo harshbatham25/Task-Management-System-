@@ -19,7 +19,7 @@ def cli():
     pass
 
 
-@cli.command()
+@cli.command(name='add')
 @click.option('--title', '-t', required=True, help='Task title')
 @click.option('--description', '-d', default='Not Defined', help='Task description')
 @click.option('--priority', '-p', type=click.Choice(['low', 'medium', 'high']), default='medium', help='Task priority')
@@ -102,7 +102,7 @@ def list_tasks(id, status, priority, title):
         click.echo(click.style("✗ Error: Cannot connect to API. Make sure the server is running.", fg='red'))
 
 
-@cli.command()
+@cli.command(name='update')
 @click.argument('task_id', type=int)
 @click.option('--title', '-t', help='Update task title')
 @click.option('--description', '-d', help='Update task description')
@@ -180,7 +180,7 @@ def delete_tasks(task_ids):
         click.echo(click.style("✗ Error: Cannot connect to API. Make sure the server is running.", fg='red'))
 
 
-@cli.command()
+@cli.command(name='view')
 @click.argument('task_id', type=int)
 def view(task_id):
     """View detailed information about a specific task"""
